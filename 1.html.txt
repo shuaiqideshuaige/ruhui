@@ -1,0 +1,273 @@
+!DOCTYPE html
+html lang=zh-CN
+head
+  meta charset=UTF-8
+  meta name=viewport content=width=device-width, initial-scale=1.0
+  title高校硕士宿舍健身 青春活力点亮校园title
+  script src=httpscdn.tailwindcss.comscript
+  link href=httpscdn.jsdelivr.netnpmfont-awesome@4.7.0cssfont-awesome.min.css rel=stylesheet
+  script
+    tailwind.config = {
+      theme {
+        extend {
+          colors {
+            primary '#3B82F6',
+            secondary '#10B981',
+            accent '#F59E0B',
+          },
+          fontFamily {
+            sans ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      }
+    }
+  script
+  style type=texttailwindcss
+    @layer utilities {
+      .text-shadow {
+        text-shadow 0 2px 4px rgba(0,0,0,0.1);
+      }
+      .card-hover {
+        transition all 0.3s ease;
+      }
+      .card-hoverhover {
+        transform translateY(-5px);
+        box-shadow 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+      }
+    }
+  style
+head
+body class=bg-gray-50 font-sans
+  !-- 导航栏 --
+  nav class=bg-white shadow-sm sticky top-0 z-50 transition-all duration-300
+    div class=container mx-auto px-4 py-3 flex justify-between items-center
+      div class=flex items-center space-x-2
+        i class=fa fa-university text-primary text-2xli
+        span class=font-bold text-lg text-gray-800校园新闻span
+      div
+      div class=hidden mdflex items-center space-x-6
+        a href=#top class=text-gray-600 hovertext-primary transition-colors首页a
+        a href=#content class=text-gray-600 hovertext-primary transition-colors正文a
+        a href=#gallery class=text-gray-600 hovertext-primary transition-colors图片a
+        a href=#related class=text-gray-600 hovertext-primary transition-colors相关报道a
+      div
+      button class=mdhidden text-gray-600 focusoutline-none
+        i class=fa fa-bars text-xli
+      button
+    div
+  nav
+
+  !-- 头部横幅 --
+  header id=top class=relative bg-gradient-to-r from-primary to-blue-500 text-white
+    div class=absolute inset-0 opacity-10
+      div class=h-full w-full bg-[url('httpspicsum.photosid3251200400')] bg-cover bg-centerdiv
+    div
+    div class=container mx-auto px-4 py-12 mdpy-20 relative z-10
+      div class=max-w-3xl mx-auto text-center
+        span class=inline-block px-3 py-1 bg-white20 rounded-full text-sm backdrop-blur-sm mb-4校园动态span
+        h1 class=text-2xl mdtext-4xl font-bold mb-4 text-shadow leading-tight
+          高校硕士宿舍开启健身模式
+        h1
+        p class=text-lg mdtext-xl opacity-90 mb-6青春活力点亮课余时光，自律精神彰显学子风采p
+        div class=flex flex-wrap justify-center gap-4 text-sm opacity-80
+          span class=flex items-centeri class=fa fa-calendar-o mr-2i 2023年10月31日span
+          span class=flex items-centeri class=fa fa-user-o mr-2i 校园记者span
+          span class=flex items-centeri class=fa fa-eye mr-2i 1,258 阅读span
+        div
+      div
+    div
+    div class=absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-gray-50 to-transparentdiv
+  header
+
+  !-- 主要内容 --
+  main id=content class=container mx-auto px-4 py-10
+    div class=max-w-3xl mx-auto
+      !-- 新闻导语 --
+      div class=bg-white rounded-xl shadow-sm p-5 mdp-7 mb-8 card-hover
+        p class=text-lg text-gray-700 leading-relaxed italic border-l-4 border-primary pl-4
+          近日，某高校硕士研究生马洪腾与尹如辉在宿舍坚持锻炼身体的场景，成为校园里一道别样的风景线。两人利用课余碎片碎片时间，在有限的宿舍空间内开展轻度健身运动，用自律与活力诠释青年学子的健康生活态度。
+        p
+      div
+
+      !-- 第一部分 --
+      section class=mb-10
+        div class=flex items-center mb-5
+          div class=w-10 h-1 bg-secondary rounded-full mr-3div
+          h2 class=text-xl mdtext-2xl font-bold text-gray-800方寸空间里的健身日常h2
+        div
+        div class=flex flex-col mdflex-row gap-6 items-center
+          div class=mdw-12
+            p class=text-gray-700 leading-relaxed mb-3
+              研一学业任务不算轻松，很难挤出整块时间去健身房，宿舍就成了我们的'迷你运动馆'。马洪腾介绍，他们根据宿舍空间大小，选择了俯卧撑、平板支撑、瑜伽拉伸等无需大型器材的运动项目，搭配弹力带、瑜伽垫等简易装备，每天固定抽出30分钟开展锻炼。
+            p
+            p class=text-gray-700 leading-relaxed
+              尹如辉补充道，两人会相互监督、搭配训练，比如一人做俯卧撑时，另一人负责计时鼓励，既保证了锻炼效果，也让健身过程更有动力。有时候学习累了，起身动一动，不仅能缓解久坐的疲惫，还能让思维更清晰，反而提高了学习效率。
+            p
+          div
+          div class=mdw-12 rounded-xl overflow-hidden shadow-md card-hover
+            img src=httpspicsum.photosid176600400 alt=宿舍健身场景 class=w-full h-auto
+          div
+        div
+      section
+
+      !-- 第二部分 --
+      section class=mb-10
+        div class=flex items-center mb-5
+          div class=w-10 h-1 bg-accent rounded-full mr-3div
+          h2 class=text-xl mdtext-2xl font-bold text-gray-800合规健身传递正能量h2
+        div
+        div class=bg-blue-50 rounded-xl p-5 mdp-7 border border-blue-100
+          p class=text-gray-700 leading-relaxed mb-3
+            据悉，两人的健身行为严格遵守学校宿舍管理规定，避开午休、夜间休息等时段，选择在下午课后或傍晚进行，全程控制动作幅度和音量，避免影响室友和邻舍休息。他们还会在锻炼后及时整理场地，保持宿舍环境整洁。
+          p
+          p class=text-gray-700 leading-relaxed
+            之前担心宿舍运动可能不符合规定，特意查阅了学校的宿舍管理条例，确认瑜伽、自重训练等轻度运动是允许的。马洪腾说，他们也希望通过这种方式，带动身边同学利用碎片化时间参与健身，在紧张的科研学习之余兼顾身心健康。
+          p
+        div
+      section
+
+      !-- 第三部分 --
+      section class=mb-10
+        div class=flex items-center mb-5
+          div class=w-10 h-1 bg-primary rounded-full mr-3div
+          h2 class=text-xl mdtext-2xl font-bold text-gray-800青春自律彰显学子风采h2
+        div
+        div class=flex flex-col mdflex-row-reverse gap-6 items-center
+          div class=mdw-12
+            p class=text-gray-700 leading-relaxed mb-3
+              两人的坚持不仅让自己收获了强健的体魄，也感染了同宿舍及隔壁宿舍的同学。不少室友表示，看到他们每天坚持锻炼，自己也开始加入简单的拉伸运动，宿舍里逐渐形成了主动健身、积极生活的小氛围。
+            p
+            p class=text-gray-700 leading-relaxed
+              该校辅导员表示，马洪腾与尹如辉的行为展现了硕士学子合理规划时间、平衡学习与生活的能力，也传递了积极向上的青春正能量。希望更多学生能像他们一样，找到适合自己的健康生活方式，在学术钻研的同时保持身心活力。
+            p
+          div
+          div class=mdw-12 rounded-xl overflow-hidden shadow-md card-hover
+            img src=httpspicsum.photosid116600400 alt=校园健身氛围 class=w-full h-auto
+          div
+        div
+      section
+
+      !-- 图片展示区 --
+      section id=gallery class=mb-10
+        h2 class=text-xl mdtext-2xl font-bold text-gray-800 mb-5 text-center健身瞬间h2
+        div class=grid grid-cols-1 mdgrid-cols-2 gap-4
+          div class=rounded-lg overflow-hidden shadow-sm card-hover
+            img src=httpspicsum.photosid177600400 alt=健身场景1 class=w-full h-56 object-cover
+          div
+          div class=rounded-lg overflow-hidden shadow-sm card-hover
+            img src=httpspicsum.photosid180600400 alt=健身场景2 class=w-full h-56 object-cover
+          div
+        div
+      section
+
+      !-- 相关报道 --
+      section id=related class=mb-10
+        h2 class=text-xl mdtext-2xl font-bold text-gray-800 mb-5相关校园报道h2
+        div class=grid grid-cols-1 mdgrid-cols-3 gap-5
+          a href=# class=bg-white rounded-xl shadow-sm overflow-hidden card-hover block
+            img src=httpspicsum.photosid20400300 alt=校园活动 class=w-full h-40 object-cover
+            div class=p-4
+              h3 class=font-semibold text-gray-800 hovertext-primary transition-colors校园健身节活动顺利举办h3
+              p class=text-gray-600 text-sm mt-2各类趣味健身项目吸引众多师生参与...p
+            div
+          a
+          a href=# class=bg-white rounded-xl shadow-sm overflow-hidden card-hover block
+            img src=httpspicsum.photosid26400300 alt=宿舍文化 class=w-full h-40 object-cover
+            div class=p-4
+              h3 class=font-semibold text-gray-800 hovertext-primary transition-colors宿舍文化节：打造温馨学习空间h3
+              p class=text-gray-600 text-sm mt-2展示学子创意，营造良好住宿环境...p
+            div
+          a
+          a href=# class=bg-white rounded-xl shadow-sm overflow-hidden card-hover block
+            img src=httpspicsum.photosid42400300 alt=学术生活 class=w-full h-40 object-cover
+            div class=p-4
+              h3 class=font-semibold text-gray-800 hovertext-primary transition-colors硕士学子如何平衡科研与生活h3
+              p class=text-gray-600 text-sm mt-2专访多位优秀研究生分享时间管理技巧...p
+            div
+          a
+        div
+      section
+
+      !-- 评论区 --
+      section class=bg-white rounded-xl shadow-sm p-5 mdp-7
+        h2 class=text-xl mdtext-2xl font-bold text-gray-800 mb-5网友评论h2
+        div class=space-y-5
+          div class=flex gap-3
+            img src=httpspicsum.photosid64100100 alt=用户头像 class=w-10 h-10 rounded-full object-cover
+            div
+              div class=flex items-center mb-1
+                h4 class=font-medium text-gray-800校园君h4
+                span class=text-gray-400 text-sm ml-22小时前span
+              div
+              p class=text-gray-600这种自律精神值得学习！在忙碌的学业中坚持锻炼，太不容易了p
+            div
+          div
+          div class=flex gap-3
+            img src=httpspicsum.photosid65100100 alt=用户头像 class=w-10 h-10 rounded-full object-cover
+            div
+              div class=flex items-center mb-1
+                h4 class=font-medium text-gray-800研究生小李h4
+                span class=text-gray-400 text-sm ml-25小时前span
+              div
+              p class=text-gray-600确实，宿舍健身是个好选择，不用特意去健身房，碎片时间就能利用起来p
+            div
+          div
+          div class=pt-4 border-t border-gray-100
+            button class=px-5 py-2 bg-primary text-white rounded-full hoverbg-primary90 transition-colors flex items-center
+              i class=fa fa-comment-o mr-2i 发表评论
+            button
+          div
+        div
+      section
+    div
+  main
+
+  !-- 页脚 --
+  footer class=bg-gray-800 text-white py-10
+    div class=container mx-auto px-4
+      div class=max-w-3xl mx-auto
+        div class=flex flex-col mdflex-row justify-between items-center mb-6
+          div class=flex items-center mb-4 mdmb-0
+            i class=fa fa-university text-2xl mr-2i
+            span class=font-bold text-xl校园新闻网span
+          div
+          div class=flex space-x-4
+            a href=# class=text-gray-300 hovertext-white transition-colorsi class=fa fa-weibo text-xlia
+            a href=# class=text-gray-300 hovertext-white transition-colorsi class=fa fa-wechat text-xlia
+            a href=# class=text-gray-300 hovertext-white transition-colorsi class=fa fa-instagram text-xlia
+          div
+        div
+        div class=border-t border-gray-700 pt-6 text-center text-gray-400 text-sm
+          p© 2023 校园新闻网 版权所有p
+          p class=mt-2联系我们 news@campus.edu.cnp
+        div
+      div
+    div
+  footer
+
+  !-- 返回顶部按钮 --
+  button id=backToTop class=fixed bottom-5 right-5 bg-primary text-white w-10 h-10 rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all duration-300 hoverbg-primary90
+    i class=fa fa-arrow-upi
+  button
+
+  script
+     返回顶部按钮
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () = {
+      backToTopBtn.classList.toggle('opacity-100', window.pageYOffset  300);
+      backToTopBtn.classList.toggle('invisible', window.pageYOffset = 300);
+    });
+    backToTopBtn.addEventListener('click', () = {
+      window.scrollTo({ top 0, behavior 'smooth' });
+    });
+
+     导航栏滚动效果
+    const nav = document.querySelector('nav');
+    window.addEventListener('scroll', () = {
+      nav.classList.toggle('py-2', window.scrollY  100);
+      nav.classList.toggle('py-3', window.scrollY = 100);
+      nav.classList.toggle('shadow', window.scrollY  100);
+    });
+  script
+body
+html
